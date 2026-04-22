@@ -1,0 +1,4 @@
+/vendor/
+/writable/*
+!.gitkeep
+.env
