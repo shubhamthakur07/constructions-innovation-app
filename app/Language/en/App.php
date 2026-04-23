@@ -26,6 +26,8 @@ return [
     'sign_in' => 'Sign In',
     'contact_messages' => 'Contact Messages',
     'pages' => 'Pages',
+    'locations' => 'Locations',
+    'get_a_quote' => 'Get a Quote',
     'view_website' => 'View Website',
 
     // Messages

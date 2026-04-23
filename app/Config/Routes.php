@@ -118,6 +118,11 @@ $routes->group('admin', ['filter' => 'admin'], function ($routes) {
     $routes->get('locations/edit/(:num)', '\App\Controllers\Admin\Locations::edit/$1');
     $routes->post('locations/update/(:num)', '\App\Controllers\Admin\Locations::update/$1');
     $routes->get('locations/delete/(:num)', '\App\Controllers\Admin\Locations::delete/$1');
+
+    // Location Quotes
+    $routes->get('location-quotes', '\App\Controllers\Admin\LocationQuotes::index');
+    $routes->post('location-quotes/update-status/(:num)', '\App\Controllers\Admin\LocationQuotes::updateStatus/$1');
+    $routes->get('location-quotes/delete/(:num)', '\App\Controllers\Admin\LocationQuotes::delete/$1');
 });
 
 // PWA Manifest
@@ -144,8 +149,8 @@ $routes->get('projects/(:segment)', '\App\Controllers\Projects::show/$1');
 
 // Locations
 $routes->get('locations', '\App\Controllers\Locations::index');
-// ADD THIS: Dynamic location route
 $routes->get('locations/(:segment)', '\App\Controllers\Locations::show/$1');
+$routes->post('locations/submit-quote', '\App\Controllers\Locations::submitQuote');
 
 // ADD THIS: Route to handle the form submission
 $routes->post('locations/submit-quote', '\App\Controllers\Locations::submitQuote');

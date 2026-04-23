@@ -117,6 +117,12 @@
                 </a>
             </li>
             <li>
+                <a href="<?= url_to('\App\Controllers\Admin\Locations::index') ?>"
+                    class="<?= str_contains(uri_string(), 'admin/locations') ? 'active' : '' ?>">
+                    <i class="fas fa-map-marker-alt"></i> <?= lang('App.locations') ?>
+                </a>
+            </li>
+            <li>
                 <a href="<?= url_to('\App\Controllers\Admin\Settings::index') ?>"
                     class="<?= str_contains(uri_string(), 'admin/settings') ? 'active' : '' ?>">
                     <i class="fas fa-cog"></i> <?= lang('App.website_settings') ?>
@@ -138,6 +144,12 @@
                 <a href="<?= url_to('\App\Controllers\Admin\ContactMessages::index') ?>"
                     class="<?= str_contains(uri_string(), 'admin/contact-messages') ? 'active' : '' ?>">
                     <i class="fas fa-envelope"></i> <?= lang('App.contact_messages') ?>
+                </a>
+            </li>
+            <li>
+                <a href="<?= url_to('\App\Controllers\Admin\LocationQuotes::index') ?>"
+                    class="<?= str_contains(uri_string(), 'admin/location-quotes') ? 'active' : '' ?>">
+                    <i class="fas fa-quote-left"></i> <?= lang('App.get_a_quote') ?>
                 </a>
             </li>
             <li>

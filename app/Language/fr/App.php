@@ -26,6 +26,8 @@ return [
     'sign_in' => 'Se Connecter',
     'contact_messages' => 'Messages',
     'pages' => 'Pages',
+    'locations' => 'Lieux',
+    'get_a_quote' => 'Devis',
     'view_website' => 'Voir le site',
 
     // Messages
